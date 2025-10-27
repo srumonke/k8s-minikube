@@ -8,3 +8,5 @@
 •	Demonstrate continuous deployment for the application. 
 
 •	Demonstrate Blue-green rollout strategy for the application.
+
+Checkout attached pdf for more details
